@@ -1,0 +1,46 @@
+[
+  {
+    "id": 2,
+    "titulo": "El Mal Querer",
+    "anio": 2018,
+    "precio": 14.95,
+    "productor": {
+      "nombreArtistico": "El Guincho",
+      "pais": "España"
+    },
+    "canciones": [
+      {
+        "numeroPista": 1,
+        "titulo": "Malamente",
+        "duracionSegundos": 150
+      },
+      {
+        "numeroPista": 2,
+        "titulo": "Pienso en tu mirá",
+        "duracionSegundos": 193
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "titulo": "Currents",
+    "anio": 2015,
+    "precio": 22.0,
+    "productor": {
+      "nombreArtistico": "Kevin Parker",
+      "pais": "Australia"
+    },
+    "canciones": [
+      {
+        "numeroPista": 1,
+        "titulo": "Let It Happen",
+        "duracionSegundos": 466
+      },
+      {
+        "numeroPista": 2,
+        "titulo": "The Less I Know the Better",
+        "duracionSegundos": 216
+      }
+    ]
+  }
+]
