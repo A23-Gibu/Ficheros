@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<productos>
+    <producto id="1">
+        <nombre>Secador de pelo</nombre>
+        <precio>20.99</precio>
+    </producto>
+    <producto id="2">
+        <nombre>Nokia N95</nombre>
+        <precio>920.99</precio>
+    </producto>
+    <producto id="3">
+        <nombre>HP Otter</nombre>
+        <precio>1120.99</precio>
+    </producto>
+</productos>

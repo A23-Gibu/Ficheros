@@ -1,0 +1,17 @@
+[
+  {
+    "id": 1,
+    "nombre": "Secador de pelo",
+    "precio": 20.99
+  },
+  {
+    "id": 2,
+    "nombre": "Nokia N95",
+    "precio": 920.99
+  },
+  {
+    "id": 3,
+    "nombre": "HP Otter",
+    "precio": 1120.99
+  }
+]
